@@ -1,16 +1,13 @@
-## Hi there 👋
+### hello from Malaysia, i'm bl4deswag 👋
 
-<!--
-**bl4deswag/bl4deswag** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Backend engineer building reliable APIs and distributed services. Go & Python. Based in Malaysia.
 
-Here are some ideas to get you started:
+- 🌱 Learning Python
+- 🛠️ Tinkering with side projects on weekends
+- 🧩 I like small tools that do one thing well
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=bl4deswag&hide_border=true&theme=merko" alt="Commit streak" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=bl4deswag&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&theme=merko" alt="bl4deswag GitHub stats" />
+
+<img src="https://img.shields.io/badge/Docker-ff7b72?style=for-the-badge&logoColor=white" alt="Docker" /> <img src="https://img.shields.io/badge/Go-ff7b72?style=for-the-badge&logoColor=white" alt="Go" /> <img src="https://img.shields.io/badge/Python-ff7b72?style=for-the-badge&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/FastAPI-ff7b72?style=for-the-badge&logoColor=white" alt="FastAPI" /> <img src="https://img.shields.io/badge/PostgreSQL-ff7b72?style=for-the-badge&logoColor=white" alt="PostgreSQL" />
